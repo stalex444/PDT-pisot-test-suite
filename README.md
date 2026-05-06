@@ -64,7 +64,7 @@ The constant Q (root of `x^4 = x + 1`) has complex conjugates with `|σ| ≈ 1.0
 
 ## Scope
 
-This suite verifies the foundational mathematics of the Pisot/non-Pisot distinction and demonstrates its consequences for quantum coherence under a specific noise model. It does not, by itself, establish PDT as the correct theoretical framework for fundamental physics. That broader claim depends on derivations of specific physical constants from first principles, connections to deeper mathematical machinery (Langlands, arithmetic geometry), and engagement with experimental physics across the framework's claimed domain — all of which are developed in the broader corpus, with this notebook providing only the algebraic substrate.
+This suite verifies the foundational mathematics of the Pisot/non-Pisot distinction and demonstrates its consequences for quantum coherence under a specific noise model. It does not, by itself, establish PDT as the correct theoretical framework for fundamental physics. That broader claim depends on derivations of specific physical constants from first principles, connections to deeper mathematical machinery (Langlands, arithmetic geometry), and engagement with experimental physics across the framework's claimed domain — all of which are developed in the broader corpus, with this notebook providing tests related only the Pisot/nob-Pisot algebraic substrate.
 
 ---
 
@@ -79,7 +79,7 @@ This suite verifies the foundational mathematics of the Pisot/non-Pisot distinct
 
 If you use this test suite in academic work, please cite:
 
-> Alexander, S. (2026). *Computational verification of Pisot pruning: A three-test suite for the polynomial family x^n = x + 1.* Baryonix Corp. GitHub: stalex444/PDT-pisot-test-suite.
+> Alexander, S. (2026). *Computational verification of Pisot pruning: A three-test suite for the polynomial family x^n = x + 1. GitHub: stalex444/PDT-pisot-test-suite.
 
 ---
 
@@ -107,7 +107,7 @@ CC-BY 4.0. You are free to share and adapt with attribution.
 
 ## Contact
 
-Stephanie Alexander · stephanie@baryonix.com · 
+Stephanie Alexander · stephanie@baryonix.com 
 
 ---
 
