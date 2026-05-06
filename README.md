@@ -88,7 +88,7 @@ If you use this test suite in academic work, please cite:
 - Pisot, C. (1938). "La répartition modulo un et les nombres algébriques." *Annali di Pisa* 7, 205–248.
 - Siegel, C.L. (1944). "Algebraic integers whose conjugates lie in the unit circle." *Duke Math. J.* 11, 597.
 - Smyth, C.J. (1971). "On the product of the conjugates outside the unit circle of an algebraic integer." *Bull. London Math. Soc.* 3, 169–175.
-- Alexander, S. (2026). "The Dimensional Origin of Newton's Constant." 2026 GRF essay.
+- Alexander, S. (2026). "The Dimensional Origin of Newton's Constant." Submitted to the 2026 Gravity Research Foundation Essay Competition (March 4, 2026).
 
 ---
 
