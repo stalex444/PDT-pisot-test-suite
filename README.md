@@ -16,7 +16,7 @@ The notebook is also viewable directly in this repository at [`notebooks/PDT_Pis
 
 ## What the Suite Verifies
 
-A three-test suite verifying the foundational mathematics of [Pisot Dimensional Theory](https://github.com/stalex444/dimensional-origin-Newton) (PDT). Each test is independent of the others and addresses a distinct skeptical objection. The suite functions both as verification (the algebraic foundation is sound and the boundary is where the framework claims) and as visualization (the abstract Pisot/non-Pisot distinction becomes geometrically intuitable through the figures).
+A three-test suite verifying the foundational Pisot mathematics of [Pisot Dimensional Theory](https://github.com/stalex444/dimensional-origin-Newton) (PDT). Each test is independent of the others and addresses a distinct skeptical objection. The suite functions both as verification (the algebraic foundation is sound and the boundary is where the framework claims) and as visualization (the abstract Pisot/non-Pisot distinction becomes geometrically intuitable through the figures).
 
 The framework's foundational claim is that the polynomial family `x^n = x + 1` has a Pisot root at `n = 3` (the plastic constant `ρ ≈ 1.3247`) and a non-Pisot root at `n = 4` (the constant `Q ≈ 1.2207`), with the Pisot/non-Pisot boundary at this transition serving as the algebraic origin of the classical/quantum divide in physics.
 
